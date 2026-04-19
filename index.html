@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Deadlock Detection System</title>
+  <link rel="stylesheet" href="deadlock.css">
+</head>
+<body>
+
+<div class="app-header">Deadlock Detection System</div>
+
+<div class="main-container">
+
+  <!-- CONFIG -->
+  <div class="card">
+    <h3>Configuration</h3>
+
+    Processes:
+    <input type="number" id="numP" value="3" min="1">
+
+    Resources:
+    <input type="number" id="numR" value="3" min="1">
+
+    <button onclick="generateTables()">Generate Tables</button>
+  </div>
+
+  <!-- INPUT -->
+  <div class="card">
+
+    <div class="info-box">
+      Enter allocation & request values → Click Check Deadlock
+    </div>
+
+    <div id="allocationTable"></div>
+    <div id="requestTable"></div>
+
+    <button onclick="checkDeadlock()">Check Deadlock</button>
+
+  </div>
+
+  <!-- GRAPH -->
+  <div class="card">
+    <h3>Resource Allocation Graph</h3>
+    <canvas id="ragCanvas" width="600" height="400"></canvas>
+  </div>
+
+  <!-- RESULT -->
+  <div class="card">
+
+    <h3>Relations</h3>
+    <div id="relation"></div>
+
+    <h3>Result</h3>
+    <div id="result"></div>
+
+    <h3>Solution</h3>
+    <div id="solution"></div>
+
+  </div>
+
+</div>
+
+<script src="deadlock.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+}
+
+.app-header {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.8);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.card {
+  width: 100%;
+  max-width: 700px;
+}
+h3 {
+  border-left: 4px solid #2563eb;
+  padding-left: 10px;
+}
+
+.info-box {
+  background: #eff6ff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  table-layout: fixed;
+
+  border-spacing: 6px;
+}
+
+td {
+  padding: 6px;
+}
+canvas {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(59,130,246,0.4);
+}
+
+#relation, #solution {
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.safe {
+  background: #dcfce7;
+  color: green;
+}
+
+.deadlock {
+  background: #fee2e2;
+  color: red;
+}
+
+canvas {
+  display: block;
+  text-align: center;
+}
